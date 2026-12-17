@@ -112,6 +112,6 @@ reflected by updating the "Last updated" date above.
 ## Contact
 
 Questions about this policy or your privacy:
-**defnota.official@gmail.com**
+**guitar@defnota.com**
 
 Definitely Not A LLC

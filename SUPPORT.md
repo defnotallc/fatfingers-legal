@@ -6,7 +6,7 @@ Need help with **FatFingers Guitar**? You're in the right place.
 
 The fastest way to reach us:
 
-**📧 defnota.official@gmail.com**
+**📧 guitar@defnota.com**
 
 We typically respond within 2–3 business days. When emailing, please include:
 - Your device model and iOS version
@@ -49,4 +49,4 @@ See our [Privacy Policy](PRIVACY.md).
 
 ---
 
-Definitely Not A LLC · defnota.official@gmail.com
+Definitely Not A LLC · guitar@defnota.com
